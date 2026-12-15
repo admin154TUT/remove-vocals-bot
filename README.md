@@ -288,7 +288,7 @@ MP3 приходит файлом — сохраните его из чата в
 - Works with links and files
 - Result in 1–2 minutes
 
-**Расширенный FAQ (RU):** [FAQ-RU.md](FAQ-RU.md)
+**FAQ (RU):** [FAQ-RU.md](FAQ-RU.md) — 50 вопросов и ответов.
 
 ## FAQ
 
