@@ -2,6 +2,13 @@
 
 [![Telegram bot](https://img.shields.io/badge/Telegram-@UbratVokalBot-2CA5E0?logo=telegram)](https://t.me/UbratVokalBot?start=s_gh)
 
+> **Repository scope / Объём репозитория:** documentation only; the bot's source code is not public. Документация; исходный код бота не публикуется.
+>
+> **Author and owner / Автор и владелец:** SunoMP3 project. Contact / связь: https://sunomp3.net/o-proekte.html
+>
+> Independent project. Not affiliated with Suno AI.
+
+
 **Remove Vocals** (@UbratVokalBot) splits a song into instrumental and vocals. Send a link or a file — get the instrumental (backing track) and, if needed, the a cappella.
 
 **Bot:** [@UbratVokalBot](https://t.me/UbratVokalBot?start=s_gh) · **Guide (RU):** https://sunomp3.net/bot-minus.html
