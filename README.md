@@ -1,4 +1,4 @@
-# Remove Vocals — убрать вокал: минусовка и акапелла в Telegram
+# Убрать вокал из песни/музыки • Извлечь/удалить голос • минус — @UbratVokalBot
 
 [![Telegram bot](https://img.shields.io/badge/Telegram-@UbratVokalBot-2CA5E0?logo=telegram)](https://t.me/UbratVokalBot?start=s_gh_readme)
 
